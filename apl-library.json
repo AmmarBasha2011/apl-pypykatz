@@ -1,0 +1,20 @@
+{
+  "name": "pypykatz",
+  "package": "pypykatz",
+  "version": "1.0.0",
+  "title": "مكتبة pypykatz — مكتبة pypykatz للغة APL للغة APL",
+  "description": "مكتبة pypykatz للغة APL. كلمات عربية للغة APL تلف حزمة pypykatz.",
+  "entry": "pypykatz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypykatz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pypykatz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pypykatz"
+}
