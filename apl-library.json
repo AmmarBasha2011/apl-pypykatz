@@ -2,7 +2,7 @@
   "name": "pypykatz",
   "package": "pypykatz",
   "version": "1.0.0",
-  "title": "مكتبة pypykatz — مكتبة pypykatz للغة APL للغة APL",
+  "title": "مكتبة pypykatz للغة APL",
   "description": "مكتبة pypykatz للغة APL. كلمات عربية للغة APL تلف حزمة pypykatz.",
   "entry": "pypykatz_funcs.py",
   "license": "PSF-2.0",
